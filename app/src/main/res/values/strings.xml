@@ -1,0 +1,304 @@
+<resources>
+    <string name="app_name">Обитель</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_texts">Тексты</string>
+    <string name="nav_meditation">Медитация</string>
+    <string name="nav_chakras">Чакры</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Traditions -->
+    <string name="tradition_all">Все направления</string>
+    <string name="tradition_buddhism">Буддизм</string>
+    <string name="tradition_yoga">Йога</string>
+    <string name="tradition_hinduism">Йога</string>
+
+    <!-- Study Levels -->
+    <string name="level_beginner">Начальный</string>
+    <string name="level_intermediate">Средний</string>
+    <string name="level_advanced">Углублённый</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">Доброе утро</string>
+    <string name="home_greeting_day">Мирный день</string>
+    <string name="home_greeting_evening">Тихий вечер</string>
+    <string name="home_greeting_night">Глубокая тишина</string>
+    <string name="home_subtitle">Пространство тишины, созерцания и древней мудрости</string>
+    <string name="home_daily_quote_label">Слово дня</string>
+    <string name="home_start_meditation_title">Войти в тишину</string>
+    <string name="home_start_meditation_subtitle">Осознанное дыхание и таймер созерцания</string>
+    <string name="home_start_meditation_cta">Начать практику</string>
+    <string name="home_shortcut_texts_title">Священные тексты</string>
+    <string name="home_shortcut_texts_subtitle">Палийский канон, Упанишады и сутры</string>
+    <string name="home_shortcut_chakras_title">Чакры и мантры</string>
+    <string name="home_shortcut_chakras_subtitle">Тонкие центры и звуковая традиция</string>
+    <string name="home_daily_practice_section">Практика дня</string>
+    <string name="home_recommended_readings_section">Рекомендуемое чтение</string>
+    <string name="home_read_more">Открыть</string>
+
+    <!-- Texts Screen -->
+    <string name="texts_title">Библиотека текстов</string>
+    <string name="texts_subtitle">Подлинные памятники буддийской и индуистской мысли</string>
+    <string name="texts_language_label">Язык оригинала</string>
+    <string name="texts_preview_note">Вводный обзор и подлинный фрагмент. Полные главы и комментарии появятся на следующих этапах.</string>
+    <string name="texts_bookmark_add">Сохранить</string>
+    <string name="texts_bookmark_remove">В сохранённом</string>
+    <string name="texts_close">Закрыть</string>
+
+    <!-- Meditation Screen -->
+    <string name="meditation_title">Медитация</string>
+    <string name="meditation_subtitle">Осознанность, дыхание и созерцательные техники</string>
+    <string name="meditation_duration_label">Длительность</string>
+    <string name="meditation_minutes_format">%1$d мин</string>
+    <string name="meditation_start">Начать</string>
+    <string name="meditation_pause">Пауза</string>
+    <string name="meditation_resume">Продолжить</string>
+    <string name="meditation_reset">Сбросить</string>
+    <string name="meditation_phase_breathe_in">Спокойный вдох</string>
+    <string name="meditation_phase_breathe_out">Мягкий выдох</string>
+    <string name="meditation_phase_ready">Выберите традицию и длительность</string>
+    <string name="meditation_audio_coming_soon">Аудиосопровождение и поющие чаши готовятся для следующего этапа</string>
+    <string name="meditation_practices_section">Методы созерцания</string>
+
+    <!-- Chakras Screen -->
+    <string name="chakras_title">Чакры и мантры</string>
+    <string name="chakras_subtitle">Энергетические центры йогической традиции и священные слоги</string>
+    <string name="chakras_tab_chakras">Семь чакр</string>
+    <string name="chakras_tab_mantras">Мантры</string>
+    <string name="chakras_tradition_context">Классическая система семи чакр восходит к индуистской тантрической традиции (Сат-чакра-нирупана). В буддизме Ваджраяны существует самостоятельная система тонких каналов и чакр.</string>
+    <string name="chakras_bija_label">Биджа-мантра</string>
+    <string name="chakras_element_label">Стихия</string>
+    <string name="chakras_location_label">Область</string>
+    <string name="chakras_focus_label">Смысл созерцания</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_subtitle">Личные настройки обители и путь практики</string>
+    <string name="profile_stats_section">Ритм практики</string>
+    <string name="profile_sessions_label">Сессий завершено</string>
+    <string name="profile_minutes_label">Минут в тишине</string>
+    <string name="profile_saved_texts_label">Сохранённых текстов</string>
+    <string name="profile_saved_section">Сохранённые тексты</string>
+    <string name="profile_saved_empty">Отмеченные вами тексты из библиотеки появятся здесь для быстрого возвращения.</string>
+    <string name="profile_settings_section">Настройки пространства</string>
+    <string name="profile_theme_label">Оформление</string>
+    <string name="profile_theme_light">Светлое</string>
+    <string name="profile_theme_dark">Тёмное</string>
+    <string name="profile_theme_system">Системное</string>
+    <string name="profile_tradition_focus_label">Фокус традиции</string>
+    <string name="profile_language_label">Язык интерфейса</string>
+    <string name="profile_language_note">Архитектура приложения подготовлена для добавления новых языков (например, английского и санскрита/пали в транслитерации).</string>
+
+    <!-- Phase 2: Sacred Text Library -->
+    <string name="library_search_placeholder">Поиск по названию, оригиналу, словам текста…</string>
+    <string name="library_search_clear">Очистить поиск</string>
+    <string name="library_featured_label">Избранный памятник</string>
+    <string name="library_featured_open">Изучить памятник</string>
+    <string name="library_favorites_filter">Избранное</string>
+    <string name="library_offline_badge">Доступен офлайн</string>
+    <string name="library_empty_title">Совпадений не найдено</string>
+    <string name="library_empty_subtitle">Попробуйте изменить строку поиска или сбросить выбранные фильтры.</string>
+    <string name="library_reset_filters">Сбросить фильтры</string>
+    <string name="library_results_count">Найдено памятников: %1$d</string>
+
+    <!-- Categories -->
+    <string name="category_all">Все</string>
+    <string name="category_buddhism">Буддизм</string>
+    <string name="category_hinduism">Индуизм</string>
+    <string name="category_theravada">Тхеравада</string>
+    <string name="category_mahayana">Махаяна</string>
+    <string name="category_vajrayana">Ваджраяна</string>
+    <string name="category_vedic">Ведическая литература</string>
+    <string name="category_philosophical">Философские тексты</string>
+
+    <!-- Language & Text Type Filters -->
+    <string name="lang_filter_all">Все языки</string>
+    <string name="lang_filter_pali">Пали</string>
+    <string name="lang_filter_sanskrit">Санскрит</string>
+
+    <string name="text_type_all">Все жанры</string>
+    <string name="text_type_sutra">Сутры и сутты</string>
+    <string name="text_type_poetry">Строфы и поэзия</string>
+    <string name="text_type_hymns">Ведические гимны</string>
+    <string name="text_type_treatise">Философские трактаты</string>
+    <string name="text_type_upanishad">Упанишады</string>
+
+    <!-- Copyright Status -->
+    <string name="copyright_public_domain">Общественное достояние</string>
+    <string name="copyright_open_license">Открытая лицензия</string>
+    <string name="copyright_reference_only">Охраняется авторским правом</string>
+
+    <!-- Text Details Screen -->
+    <string name="details_back">Назад</string>
+    <string name="details_period_section">Исторический период</string>
+    <string name="details_scholarly_consensus">Научный консенсус</string>
+    <string name="details_traditional_account">Традиционное воззрение</string>
+    <string name="details_description_section">О памятнике</string>
+    <string name="details_significance_section">Историческое и философское значение</string>
+    <string name="details_translations_section">Русские переводы и источники</string>
+    <string name="details_translator_label">Переводчик</string>
+    <string name="details_edition_label">Издание</string>
+    <string name="details_year_label">Год</string>
+    <string name="details_source_label">Источник</string>
+    <string name="details_license_label">Правовой статус</string>
+    <string name="details_no_verified_translation">Верифицированный русский перевод в открытом доступе для этого памятника пока не подключён. Оригинальный текст на языке традиции доступен для изучения.</string>
+    <string name="details_start_reading">Открыть текст</string>
+    <string name="details_continue_reading">Продолжить чтение</string>
+    <string name="details_passages_indexed">Индексировано отрывков: %1$d</string>
+
+    <!-- Text Reader Screen -->
+    <string name="reader_mode_both">Параллельно</string>
+    <string name="reader_mode_original">Оригинал</string>
+    <string name="reader_mode_translation">Перевод и справка</string>
+    <string name="reader_theme_follow_app">Как в приложении</string>
+    <string name="reader_theme_light">Светлый пергамент</string>
+    <string name="reader_theme_dark">Ночное чтение</string>
+    <string name="reader_settings_title">Настройки чтения</string>
+    <string name="reader_font_size_label">Размер шрифта</string>
+    <string name="reader_line_spacing_label">Межстрочный интервал</string>
+    <string name="reader_display_mode_label">Режим отображения</string>
+    <string name="reader_theme_label">Цветовая схема чтения</string>
+    <string name="reader_search_hint">Поиск внутри текста…</string>
+    <string name="reader_search_matches">Найдено отрывков: %1$d</string>
+    <string name="reader_bookmarks_title">Закладки в этом тексте</string>
+    <string name="reader_bookmarks_empty">Вы ещё не отметили ни одного отрывка. Нажмите на значок закладки рядом со строфой.</string>
+    <string name="reader_bookmark_passage">Закладка на отрывок</string>
+    <string name="reader_translation_unavailable_badge">Открытый русский перевод не подключён</string>
+    <string name="reader_verified_translation_badge">Проверенный перевод</string>
+    <string name="reader_progress_restored">Восстановлена последняя позиция чтения</string>
+
+    <!-- Network & Full-Text Library -->
+    <string name="library_syncing">Обновление каталога из SuttaCentral и Sanatan Digital…</string>
+    <string name="library_sync_retry">Обновить</string>
+    <string name="library_full_online_badge">Полный текст онлайн</string>
+    <string name="library_cached_progress_badge">Кэш: %1$d из %2$d</string>
+    <string name="library_cached_all_badge">Сохранено полностью (%1$d)</string>
+    <string name="library_pending_source_badge">Источник не подключён</string>
+    <string name="library_chapters_count">Разделов: %1$d</string>
+    <string name="library_ru_available_badge">Есть русский перевод</string>
+    <string name="library_original_only_badge">Только оригинал</string>
+
+    <string name="details_toc_section">Оглавление (%1$d)</string>
+    <string name="details_toc_loading">Загрузка полного оглавления…</string>
+    <string name="details_toc_retry">Повторить загрузку оглавления</string>
+    <string name="details_download_all">Скачать полностью для офлайн-чтения</string>
+    <string name="details_downloading_progress">Загрузка: %1$d из %2$d</string>
+    <string name="details_downloaded_all">Полностью сохранено в кэше</string>
+    <string name="details_show_all_toc">Показать все разделы (%1$d)</string>
+    <string name="details_source_unavailable_title">Внешний источник для полного текста пока не подключён</string>
+    <string name="details_cached_tag">Офлайн</string>
+
+    <string name="reader_toc_title">Оглавление</string>
+    <string name="reader_toc_filter_hint">Поиск главы или сутты…</string>
+    <string name="reader_prev_chapter">Пред. глава</string>
+    <string name="reader_next_chapter">След. глава</string>
+    <string name="reader_loading_chapter">Загрузка полного текста…</string>
+    <string name="reader_error_title">Не удалось загрузить текст</string>
+    <string name="reader_error_offline_title">Нет подключения к интернету</string>
+    <string name="reader_retry">Повторить</string>
+    <string name="reader_loaded_from_cache">Загружено из офлайн-кэша</string>
+    <string name="reader_loaded_from_network">Загружено из сети</string>
+    <string name="reader_translation_picker_label">Издание перевода</string>
+    <string name="reader_unaligned_notice_title">Несегментированный перевод</string>
+    <string name="reader_parallel_unverified_notice">Этот перевод является подлинным, но не разбит 1:1 по строкам оригинала. Откройте вкладку «Перевод и справка» или читайте полный перевод в отдельном блоке ниже.</string>
+
+    <!-- Phase 4: Chakras, Mantras & Energy Practices -->
+    <string name="chakras_tab_encyclopedia">Энциклопедия</string>
+    <string name="chakras_tab_practice">Практика и цели</string>
+    <string name="chakras_diagram_hint">Нажмите на центр вдоль оси тела, чтобы изучить символику или начать практику</string>
+    <string name="chakras_open_details">Подробный профиль</string>
+    <string name="chakras_start_meditation">Медитация с чакрой</string>
+    <string name="chakras_petals_format">%1$d лепестков</string>
+    <string name="chakras_petals_thousand">1000 лепестков</string>
+    <string name="chakras_classical_vs_modern_title">Традиция и современность</string>
+    <string name="chakras_meaning_section">Смысл и созерцательное значение</string>
+    <string name="chakras_symbolism_section">Традиционная символика и янтра</string>
+    <string name="chakras_traditions_role_section">Роль в духовных традициях</string>
+    <string name="chakras_practices_section">Связанные созерцательные практики</string>
+    <string name="chakras_history_section">Историческая справка</string>
+    <string name="chakras_sources_section">Источники и литература</string>
+    <string name="chakras_pronunciation_latin">Транслитерация (IAST)</string>
+    <string name="chakras_pronunciation_ru">Фонетическая подсказка (рус.)</string>
+    <string name="chakras_traditional_color_label">Традиционный цвет</string>
+    <string name="chakras_favorite_add">Добавить чакру в избранное</string>
+    <string name="chakras_favorite_remove">Убрать чакру из избранного</string>
+
+    <!-- Mantras & Audio -->
+    <string name="mantra_search_placeholder">Поиск мантры, слога или традиции…</string>
+    <string name="mantra_filter_audio_only">С аудио</string>
+    <string name="mantra_script_label">Оригинал</string>
+    <string name="mantra_translation_label">Перевод и смысл</string>
+    <string name="mantra_context_label">Религиозный контекст</string>
+    <string name="mantra_practice_label">Связанная практика</string>
+    <string name="mantra_source_label">Источник</string>
+    <string name="mantra_practice_cta">Практиковать в медитации</string>
+    <string name="mantra_audio_play">Слушать запись</string>
+    <string name="mantra_audio_pause">Пауза</string>
+    <string name="mantra_audio_stop">Остановить</string>
+    <string name="mantra_audio_loop">Повтор</string>
+    <string name="mantra_audio_speed">Скорость</string>
+    <string name="mantra_audio_volume">Громкость</string>
+    <string name="mantra_audio_download">Скачать офлайн</string>
+    <string name="mantra_audio_cached">Аудио офлайн</string>
+    <string name="mantra_audio_unavailable_note">Отдельная аудиозапись биджа-слога не прикреплена — используйте фонетическую подсказку или поющую чашу в режиме медитации.</string>
+    <string name="audio_notification_channel_name">Воспроизведение мантр</string>
+    <string name="audio_notification_channel_desc">Фоновое воспроизведение мантр и поющих чаш</string>
+    <string name="audio_notification_playing">Воспроизведение в фоне</string>
+    <string name="audio_notification_paused">Пауза</string>
+    <string name="audio_stop">Остановить</string>
+
+    <!-- Chakra Meditation Mode -->
+    <string name="chakra_meditation_title">Практика с чакрой</string>
+    <string name="chakra_meditation_rep_target">Цель повторений</string>
+    <string name="chakra_meditation_custom_target">Своё число</string>
+    <string name="chakra_meditation_custom_dialog_title">Своя цель повторений</string>
+    <string name="chakra_meditation_custom_hint">От 1 до 1080</string>
+    <string name="chakra_meditation_tap_bead">Засчитать повтор</string>
+    <string name="chakra_meditation_undo_rep">Отменить -1</string>
+    <string name="chakra_meditation_reset_reps">Сброс</string>
+    <string name="chakra_meditation_sound_bowl">Тибетская поющая чаша</string>
+    <string name="chakra_meditation_sound_mantra">Аудиозапись мантры</string>
+    <string name="chakra_meditation_sound_om_fallback">Аудио ОМ как звуковая опора</string>
+    <string name="chakra_meditation_finish">Завершить практику</string>
+    <string name="chakra_meditation_completed_title">Практика завершена</string>
+    <string name="chakra_meditation_completed_body">Сохранено в журнал: %1$d повторений за %2$s.</string>
+
+    <!-- Encyclopedia & Goals -->
+    <string name="encyclopedia_download_all">Скачать все статьи офлайн</string>
+    <string name="encyclopedia_all_downloaded">Все статьи доступны офлайн</string>
+    <string name="encyclopedia_offline_badge">Офлайн</string>
+    <string name="encyclopedia_download_article">Скачать офлайн</string>
+    <string name="encyclopedia_remove_offline">Удалить из кэша</string>
+    <string name="encyclopedia_disclaimer">Образовательный материал: описанные концепции отражают исторические духовные традиции, а не медицинскую диагностику или лечение.</string>
+    <string name="practice_goals_title">Личные цели практики</string>
+    <string name="practice_goals_sessions_label">Цель сессий в день: %1$d</string>
+    <string name="practice_goals_reps_label">Цель повторений в день: %1$d</string>
+    <string name="practice_history_title">История практик</string>
+    <string name="practice_history_empty">Завершённые сессии медитации с чакрами и мантрами появятся здесь.</string>
+    <string name="practice_favorites_chakras">Избранные чакры</string>
+    <string name="practice_favorites_mantras">Избранные мантры</string>
+
+    <!-- Editorial Redesign Additions -->
+    <string name="home_search_placeholder">Поиск текстов, мантр, тем…</string>
+    <string name="home_featured_texts_section">Священные тексты</string>
+    <string name="home_featured_mantras_section">Звуковая традиция и мантры</string>
+    <string name="home_articles_section">Статьи и исследования</string>
+    <string name="home_see_all">Все</string>
+    <string name="home_cat_all">Всё</string>
+    <string name="home_cat_texts">Тексты</string>
+    <string name="home_cat_meditation">Медитация</string>
+    <string name="home_cat_mantras">Мантры</string>
+    <string name="home_cat_chakras">Чакры</string>
+    <string name="home_cat_encyclopedia">Энциклопедия</string>
+
+    <string name="meditation_ending_bell_label">Мягкий колокол в завершение</string>
+    <string name="meditation_ending_bell_sub">Плавное звучание поющей чаши по окончании таймера</string>
+    <string name="meditation_mantra_card_title">Медитация с мантрой</string>
+    <string name="meditation_mantra_card_sub">Джапа, счётчик бусин мала и аудиозаписи традиции</string>
+    <string name="meditation_sounds_section">Звуки тишины и поющие чаши</string>
+    <string name="meditation_sounds_tibetan_title">Тибетская поющая чаша</string>
+    <string name="meditation_sounds_quartz_title">Кварцевые поющие чаши</string>
+    <string name="meditation_sounds_attribution">Записи Wikimedia Commons с фоновым воспроизведением</string>
+    <string name="meditation_completed_toast">Практика завершена: %1$d мин</string>
+</resources>

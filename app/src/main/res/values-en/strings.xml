@@ -1,0 +1,304 @@
+<resources>
+    <string name="app_name">Обитель</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_texts">Texts</string>
+    <string name="nav_meditation">Meditation</string>
+    <string name="nav_chakras">Chakras</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Traditions -->
+    <string name="tradition_all">All Traditions</string>
+    <string name="tradition_buddhism">Buddhism</string>
+    <string name="tradition_yoga">Yoga</string>
+    <string name="tradition_hinduism">Yoga</string>
+
+    <!-- Study Levels -->
+    <string name="level_beginner">Beginner</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">Good Morning</string>
+    <string name="home_greeting_day">Peaceful Day</string>
+    <string name="home_greeting_evening">Quiet Evening</string>
+    <string name="home_greeting_night">Deep Stillness</string>
+    <string name="home_subtitle">A digital sanctuary for stillness, contemplation, and ancient wisdom</string>
+    <string name="home_daily_quote_label">Verse of the Day</string>
+    <string name="home_start_meditation_title">Enter Stillness</string>
+    <string name="home_start_meditation_subtitle">Mindful breathing and contemplation timer</string>
+    <string name="home_start_meditation_cta">Begin Practice</string>
+    <string name="home_shortcut_texts_title">Sacred Texts</string>
+    <string name="home_shortcut_texts_subtitle">Pali Canon, Upanishads, and Sutras</string>
+    <string name="home_shortcut_chakras_title">Chakras &amp; Mantras</string>
+    <string name="home_shortcut_chakras_subtitle">Subtle centers and sound tradition</string>
+    <string name="home_daily_practice_section">Daily Practice</string>
+    <string name="home_recommended_readings_section">Recommended Reading</string>
+    <string name="home_read_more">Open</string>
+
+    <!-- Texts Screen -->
+    <string name="texts_title">Text Library</string>
+    <string name="texts_subtitle">Authentic monuments of Buddhist and Hindu thought</string>
+    <string name="texts_language_label">Original Language</string>
+    <string name="texts_preview_note">Introductory overview and authentic excerpt. Full chapters and commentaries will arrive in upcoming stages.</string>
+    <string name="texts_bookmark_add">Save</string>
+    <string name="texts_bookmark_remove">Saved</string>
+    <string name="texts_close">Close</string>
+
+    <!-- Meditation Screen -->
+    <string name="meditation_title">Meditation</string>
+    <string name="meditation_subtitle">Mindfulness, breath, and contemplative methods</string>
+    <string name="meditation_duration_label">Duration</string>
+    <string name="meditation_minutes_format">%1$d min</string>
+    <string name="meditation_start">Start</string>
+    <string name="meditation_pause">Pause</string>
+    <string name="meditation_resume">Resume</string>
+    <string name="meditation_reset">Reset</string>
+    <string name="meditation_phase_breathe_in">Calm Inhale</string>
+    <string name="meditation_phase_breathe_out">Gentle Exhale</string>
+    <string name="meditation_phase_ready">Choose a tradition and duration</string>
+    <string name="meditation_audio_coming_soon">Audio guidance and singing bowls are planned for the next stage</string>
+    <string name="meditation_practices_section">Contemplative Methods</string>
+
+    <!-- Chakras Screen -->
+    <string name="chakras_title">Chakras &amp; Mantras</string>
+    <string name="chakras_subtitle">Yogic subtle centers and sacred syllables</string>
+    <string name="chakras_tab_chakras">Seven Chakras</string>
+    <string name="chakras_tab_mantras">Mantras</string>
+    <string name="chakras_tradition_context">The classical seven-chakra system stems from the Hindu tantric tradition (Sat-chakra-nirupana). Vajrayana Buddhism maintains its own distinct system of subtle channels and chakras.</string>
+    <string name="chakras_bija_label">Bija Mantra</string>
+    <string name="chakras_element_label">Element</string>
+    <string name="chakras_location_label">Location</string>
+    <string name="chakras_focus_label">Contemplative Focus</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_subtitle">Sanctuary preferences and practice path</string>
+    <string name="profile_stats_section">Practice Rhythm</string>
+    <string name="profile_sessions_label">Sessions</string>
+    <string name="profile_minutes_label">Minutes</string>
+    <string name="profile_saved_texts_label">Saved Texts</string>
+    <string name="profile_saved_section">Saved Texts</string>
+    <string name="profile_saved_empty">Texts you bookmark from the library will appear here for quick access.</string>
+    <string name="profile_settings_section">Sanctuary Settings</string>
+    <string name="profile_theme_label">Appearance</string>
+    <string name="profile_theme_light">Light</string>
+    <string name="profile_theme_dark">Dark</string>
+    <string name="profile_theme_system">System</string>
+    <string name="profile_tradition_focus_label">Tradition Focus</string>
+    <string name="profile_language_label">Interface Language</string>
+    <string name="profile_language_note">The app architecture is prepared for additional languages (including English and transliterated Sanskrit/Pali).</string>
+
+    <!-- Phase 2: Sacred Text Library -->
+    <string name="library_search_placeholder">Search title, script, transliteration, content…</string>
+    <string name="library_search_clear">Clear search</string>
+    <string name="library_featured_label">Featured Work</string>
+    <string name="library_featured_open">Explore Work</string>
+    <string name="library_favorites_filter">Favorites</string>
+    <string name="library_offline_badge">Available Offline</string>
+    <string name="library_empty_title">No matching texts</string>
+    <string name="library_empty_subtitle">Try adjusting your search query or clearing the active filters.</string>
+    <string name="library_reset_filters">Reset Filters</string>
+    <string name="library_results_count">Works found: %1$d</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_buddhism">Buddhism</string>
+    <string name="category_hinduism">Hinduism</string>
+    <string name="category_theravada">Theravada</string>
+    <string name="category_mahayana">Mahayana</string>
+    <string name="category_vajrayana">Vajrayana</string>
+    <string name="category_vedic">Vedic Literature</string>
+    <string name="category_philosophical">Philosophical Texts</string>
+
+    <!-- Language & Text Type Filters -->
+    <string name="lang_filter_all">All Languages</string>
+    <string name="lang_filter_pali">Pali</string>
+    <string name="lang_filter_sanskrit">Sanskrit</string>
+
+    <string name="text_type_all">All Genres</string>
+    <string name="text_type_sutra">Sutras &amp; Suttas</string>
+    <string name="text_type_poetry">Verses &amp; Poetry</string>
+    <string name="text_type_hymns">Vedic Hymns</string>
+    <string name="text_type_treatise">Philosophical Treatises</string>
+    <string name="text_type_upanishad">Upanishads</string>
+
+    <!-- Copyright Status -->
+    <string name="copyright_public_domain">Public Domain</string>
+    <string name="copyright_open_license">Open License</string>
+    <string name="copyright_reference_only">Copyrighted (Reference)</string>
+
+    <!-- Text Details Screen -->
+    <string name="details_back">Back</string>
+    <string name="details_period_section">Historical Period</string>
+    <string name="details_scholarly_consensus">Scholarly Consensus</string>
+    <string name="details_traditional_account">Traditional Account</string>
+    <string name="details_description_section">Overview</string>
+    <string name="details_significance_section">Historical &amp; Philosophical Significance</string>
+    <string name="details_translations_section">Russian Translations &amp; Sources</string>
+    <string name="details_translator_label">Translator</string>
+    <string name="details_edition_label">Edition</string>
+    <string name="details_year_label">Year</string>
+    <string name="details_source_label">Source</string>
+    <string name="details_license_label">License / Rights</string>
+    <string name="details_no_verified_translation">A verified open-license Russian translation is not yet bundled for this work. Original-language passages remain available offline.</string>
+    <string name="details_start_reading">Open Text</string>
+    <string name="details_continue_reading">Continue Reading</string>
+    <string name="details_passages_indexed">Indexed passages: %1$d</string>
+
+    <!-- Text Reader Screen -->
+    <string name="reader_mode_both">Parallel</string>
+    <string name="reader_mode_original">Original</string>
+    <string name="reader_mode_translation">Translation &amp; Notes</string>
+    <string name="reader_theme_follow_app">Follow App</string>
+    <string name="reader_theme_light">Light Parchment</string>
+    <string name="reader_theme_dark">Night Reading</string>
+    <string name="reader_settings_title">Reading Settings</string>
+    <string name="reader_font_size_label">Font Size</string>
+    <string name="reader_line_spacing_label">Line Spacing</string>
+    <string name="reader_display_mode_label">Display Mode</string>
+    <string name="reader_theme_label">Reading Color Theme</string>
+    <string name="reader_search_hint">Search inside text…</string>
+    <string name="reader_search_matches">Matching passages: %1$d</string>
+    <string name="reader_bookmarks_title">Bookmarked Passages</string>
+    <string name="reader_bookmarks_empty">No passages bookmarked yet. Tap the bookmark icon next to any passage.</string>
+    <string name="reader_bookmark_passage">Bookmark passage</string>
+    <string name="reader_translation_unavailable_badge">Open Russian translation not bundled</string>
+    <string name="reader_verified_translation_badge">Verified translation</string>
+    <string name="reader_progress_restored">Restored last reading position</string>
+
+    <!-- Network & Full-Text Library -->
+    <string name="library_syncing">Syncing catalog from SuttaCentral and Sanatan Digital…</string>
+    <string name="library_sync_retry">Retry</string>
+    <string name="library_full_online_badge">Full text online</string>
+    <string name="library_cached_progress_badge">Cached: %1$d of %2$d</string>
+    <string name="library_cached_all_badge">Fully cached (%1$d)</string>
+    <string name="library_pending_source_badge">Source pending</string>
+    <string name="library_chapters_count">Sections: %1$d</string>
+    <string name="library_ru_available_badge">Russian available</string>
+    <string name="library_original_only_badge">Original script</string>
+
+    <string name="details_toc_section">Table of Contents (%1$d)</string>
+    <string name="details_toc_loading">Loading table of contents…</string>
+    <string name="details_toc_retry">Retry loading TOC</string>
+    <string name="details_download_all">Download all sections offline</string>
+    <string name="details_downloading_progress">Downloading: %1$d of %2$d</string>
+    <string name="details_downloaded_all">Fully cached offline</string>
+    <string name="details_show_all_toc">Show all sections (%1$d)</string>
+    <string name="details_source_unavailable_title">External full-text source not yet connected</string>
+    <string name="details_cached_tag">Offline</string>
+
+    <string name="reader_toc_title">Table of Contents</string>
+    <string name="reader_toc_filter_hint">Filter chapters or suttas…</string>
+    <string name="reader_prev_chapter">Previous</string>
+    <string name="reader_next_chapter">Next</string>
+    <string name="reader_loading_chapter">Loading full chapter…</string>
+    <string name="reader_error_title">Could not load text</string>
+    <string name="reader_error_offline_title">No internet connection</string>
+    <string name="reader_retry">Retry</string>
+    <string name="reader_loaded_from_cache">Loaded from offline cache</string>
+    <string name="reader_loaded_from_network">Loaded online</string>
+    <string name="reader_translation_picker_label">Translation edition</string>
+    <string name="reader_unaligned_notice_title">Unaligned continuous translation</string>
+    <string name="reader_parallel_unverified_notice">This published translation is authentic but not segment-aligned 1:1 with the Pali segments. View it in the Translation tab or in the dedicated section below.</string>
+
+    <!-- Phase 4: Chakras, Mantras & Energy Practices -->
+    <string name="chakras_tab_encyclopedia">Encyclopedia</string>
+    <string name="chakras_tab_practice">Practice &amp; Goals</string>
+    <string name="chakras_diagram_hint">Tap a center along the body axis to explore its symbolism or start a practice</string>
+    <string name="chakras_open_details">Full Profile</string>
+    <string name="chakras_start_meditation">Chakra Meditation</string>
+    <string name="chakras_petals_format">%1$d petals</string>
+    <string name="chakras_petals_thousand">1000 petals</string>
+    <string name="chakras_classical_vs_modern_title">Tradition vs Modern View</string>
+    <string name="chakras_meaning_section">Meaning &amp; Contemplative Role</string>
+    <string name="chakras_symbolism_section">Traditional Symbolism &amp; Yantra</string>
+    <string name="chakras_traditions_role_section">Role Across Spiritual Systems</string>
+    <string name="chakras_practices_section">Associated Practices</string>
+    <string name="chakras_history_section">Historical Background</string>
+    <string name="chakras_sources_section">Sources &amp; Bibliography</string>
+    <string name="chakras_pronunciation_latin">Transliteration (IAST)</string>
+    <string name="chakras_pronunciation_ru">Phonetic Aid (Cyrillic)</string>
+    <string name="chakras_traditional_color_label">Traditional Color</string>
+    <string name="chakras_favorite_add">Save chakra to favorites</string>
+    <string name="chakras_favorite_remove">Remove chakra from favorites</string>
+
+    <!-- Mantras & Audio -->
+    <string name="mantra_search_placeholder">Search mantra, syllable, or tradition…</string>
+    <string name="mantra_filter_audio_only">With Audio</string>
+    <string name="mantra_script_label">Original Script</string>
+    <string name="mantra_translation_label">Translation &amp; Meaning</string>
+    <string name="mantra_context_label">Religious Context</string>
+    <string name="mantra_practice_label">Associated Practice</string>
+    <string name="mantra_source_label">Source Attribution</string>
+    <string name="mantra_practice_cta">Practice in Meditation</string>
+    <string name="mantra_audio_play">Play Recording</string>
+    <string name="mantra_audio_pause">Pause</string>
+    <string name="mantra_audio_stop">Stop</string>
+    <string name="mantra_audio_loop">Loop</string>
+    <string name="mantra_audio_speed">Speed</string>
+    <string name="mantra_audio_volume">Volume</string>
+    <string name="mantra_audio_download">Save Offline</string>
+    <string name="mantra_audio_cached">Saved Offline</string>
+    <string name="mantra_audio_unavailable_note">No standalone recording is attached to this syllable—use the phonetic guide or the singing bowl in Meditation Mode.</string>
+    <string name="audio_notification_channel_name">Mantra Playback</string>
+    <string name="audio_notification_channel_desc">Background playback for mantras and singing bowls</string>
+    <string name="audio_notification_playing">Playing in background</string>
+    <string name="audio_notification_paused">Paused</string>
+    <string name="audio_stop">Stop</string>
+
+    <!-- Chakra Meditation Mode -->
+    <string name="chakra_meditation_title">Chakra Practice</string>
+    <string name="chakra_meditation_rep_target">Repetition Target</string>
+    <string name="chakra_meditation_custom_target">Custom</string>
+    <string name="chakra_meditation_custom_dialog_title">Custom Repetition Target</string>
+    <string name="chakra_meditation_custom_hint">From 1 to 1080</string>
+    <string name="chakra_meditation_tap_bead">Count Repetition</string>
+    <string name="chakra_meditation_undo_rep">Undo -1</string>
+    <string name="chakra_meditation_reset_reps">Reset</string>
+    <string name="chakra_meditation_sound_bowl">Tibetan Singing Bowl</string>
+    <string name="chakra_meditation_sound_mantra">Mantra Audio Recording</string>
+    <string name="chakra_meditation_sound_om_fallback">OM Audio Sound Anchor</string>
+    <string name="chakra_meditation_finish">Complete Practice</string>
+    <string name="chakra_meditation_completed_title">Practice Recorded</string>
+    <string name="chakra_meditation_completed_body">Saved to history: %1$d repetitions in %2$s.</string>
+
+    <!-- Encyclopedia & Goals -->
+    <string name="encyclopedia_download_all">Download All Offline</string>
+    <string name="encyclopedia_all_downloaded">All articles cached offline</string>
+    <string name="encyclopedia_offline_badge">Offline</string>
+    <string name="encyclopedia_download_article">Save Offline</string>
+    <string name="encyclopedia_remove_offline">Remove Cache</string>
+    <string name="encyclopedia_disclaimer">Educational reference: these concepts reflect historical spiritual traditions and are not medical advice or diagnosis.</string>
+    <string name="practice_goals_title">Personal Practice Goals</string>
+    <string name="practice_goals_sessions_label">Daily sessions target: %1$d</string>
+    <string name="practice_goals_reps_label">Daily repetitions target: %1$d</string>
+    <string name="practice_history_title">Practice History</string>
+    <string name="practice_history_empty">Completed chakra and mantra sessions will appear here.</string>
+    <string name="practice_favorites_chakras">Favorite Chakras</string>
+    <string name="practice_favorites_mantras">Favorite Mantras</string>
+
+    <!-- Editorial Redesign Additions -->
+    <string name="home_search_placeholder">Search texts, mantras, topics…</string>
+    <string name="home_featured_texts_section">Featured Sacred Texts</string>
+    <string name="home_featured_mantras_section">Featured Mantras</string>
+    <string name="home_articles_section">Educational Articles</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_cat_all">Explore</string>
+    <string name="home_cat_texts">Texts</string>
+    <string name="home_cat_meditation">Meditation</string>
+    <string name="home_cat_mantras">Mantras</string>
+    <string name="home_cat_chakras">Chakras</string>
+    <string name="home_cat_encyclopedia">Articles</string>
+
+    <string name="meditation_ending_bell_label">Gentle Ending Bell</string>
+    <string name="meditation_ending_bell_sub">Gradual singing bowl fade-in when the timer ends</string>
+    <string name="meditation_mantra_card_title">Mantra Meditation</string>
+    <string name="meditation_mantra_card_sub">Mala bead repetition counter and traditional audio</string>
+    <string name="meditation_sounds_section">Nature &amp; Singing Bowl Sounds</string>
+    <string name="meditation_sounds_tibetan_title">Tibetan Singing Bowl</string>
+    <string name="meditation_sounds_quartz_title">Crystal Quartz Bowls</string>
+    <string name="meditation_sounds_attribution">Wikimedia Commons recordings with background playback</string>
+    <string name="meditation_completed_toast">Practice completed: %1$d min</string>
+</resources>

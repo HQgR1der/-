@@ -1,0 +1,6 @@
+{
+  "name": "Обитель",
+  "description": "Мирная цифровая обитель: образовательный путеводитель по буддизму и йоге, практики медитации, мантры и энциклопедия чакр.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
